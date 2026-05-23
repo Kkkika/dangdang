@@ -1,9 +1,9 @@
 # 🐍 Dangdang Book Scrapy
 
-[![Python](./../README/Python-3.svg+xml)](https://python.org)
-[![Scrapy](./../README/Scrapy-2.svg+xml)](https://scrapy.org)
-[![MySQL](./../README/MySQL-8.svg+xml)](https://mysql.com)
-[![License](./../README/License-MIT-yellow.svg+xml)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.12-blue?logo=python)](https://python.org)
+[![Scrapy](https://img.shields.io/badge/Scrapy-2.16-green?logo=scrapy)](https://scrapy.org)
+[![MySQL](https://img.shields.io/badge/MySQL-8.0-orange?logo=mysql)](https://mysql.com)
+[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
 > 🎯 基于 **Scrapy** 框架的当当网图书爬虫，自动抓取 Python 分类下图书信息并持久化到 **MySQL** 数据库。
 
